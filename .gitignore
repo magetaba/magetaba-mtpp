@@ -63,3 +63,8 @@ coverage.html
 
 # Release artifacts
 checksums.txt
+
+# Project planning files (not for repo)
+RULES.md
+Architecture.md
+USECASE.md
