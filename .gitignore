@@ -1,0 +1,65 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+dist/
+mtpp
+mtpp-*
+
+# Go
+*.test
+*.out
+go.work
+go.sum
+vendor/
+
+# Build artifacts
+objs/
+build/
+mtproto-proxy
+
+# Configuration files (keep templates)
+*.conf
+proxy-secret
+proxy-multi.conf
+config.yaml
+
+# Secrets and sensitive data
+secrets/
+*.key
+*.pem
+*.crt
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test coverage
+coverage.txt
+coverage.html
+*.coverprofile
+
+# Development
+.env
+.env.local
+
+# Release artifacts
+checksums.txt

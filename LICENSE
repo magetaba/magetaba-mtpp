@@ -1,0 +1,35 @@
+This project is a fork of MTProxy by Telegram Messenger Inc.
+
+The original MTProxy is dual-licensed under:
+- GNU General Public License v2.0 (GPLv2)
+- GNU Lesser General Public License v2.0 (LGPLv2)
+
+This fork maintains the same dual licensing:
+
+================================================================================
+GNU GENERAL PUBLIC LICENSE Version 2, June 1991
+================================================================================
+
+See the official GPLv2 license text at:
+https://github.com/TelegramMessenger/MTProxy/blob/master/GPLv2
+
+================================================================================
+GNU LESSER GENERAL PUBLIC LICENSE Version 2, February 1999
+================================================================================
+
+See the official LGPLv2 license text at:
+https://github.com/TelegramMessenger/MTProxy/blob/master/LGPLv2
+
+================================================================================
+
+Additional components of this fork (installer, configuration management, 
+obfuscation enhancements) are licensed under the same terms (GPLv2/LGPLv2).
+
+Copyright notices:
+- Original MTProxy: Copyright (C) Telegram Messenger Inc.
+- Fork enhancements: Copyright (C) 2025 MTPP Contributors
+
+For the complete license texts, please refer to:
+- GPLv2: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+- LGPLv2: https://www.gnu.org/licenses/old-licenses/lgpl-2.0.html
+
